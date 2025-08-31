@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home • Your Home Name</title>
+  <meta name="description" content="Board-and-care home providing compassionate, professional support.">
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="preload" href="styles.css" as="style">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header style="background:#FAF7F2" class="header">
+  <div style="background:#FAF7F2" class="container nav">
+    <a class="brand" href="index.html" aria-label="Go to homepage">
+      <img style="height:80px;width:80px;" src="assets/logo.png" alt="Company logo">
+      <!-- <span class="site-name">Your Home Name</span> -->
+    </a>
+    <nav class="menu" aria-label="Primary">
+      <a aria-current="page" href="index.html">Home</a>
+      <a aria-current="false" href="services.html">Services</a>
+      <a aria-current="false" href="gallery.html">Photo Gallery</a>
+      <a aria-current="false" href="activities.html">Activities</a>
+      <a aria-current="false" href="about.html">About Us</a>
+      <a aria-current="false" href="contact.html">Contact</a>
+      <a class="cta" href="contact.html">Schedule a Visit</a>
+    </nav>
+    <button class="hamburger" aria-label="Open menu">☰</button>
+  </div>
+</header>
+
+
+<section style="background:#FAF7F2" class="hero">
+  <div class="container hero-inner">
+    <div>
+      <h1>Care That Feels Like Home</h1>
+      <p class="lead">Warm, professional support in a comfortable, licensed board‑and‑care setting. Family‑level attention, 24/7 safety, home‑cooked meals.</p>
+      <a class="cta" href="contact.html">Schedule a Visit</a>
+    </div>
+    <div class="media">
+      <img src="assets/hero.jpg" alt="Smiling residents and caregiver in a bright living room">
+    </div>
+  </div>
+</section>
+
+<section style="background:#FAF7F2" class="section">
+  <div class="container">
+    <h2>About Us</h2>
+    <p class="lead">Our story, values, and team.</p>
+    <div class="grid-3">
+      <div class="card"><h3>Our Story</h3><p>Founded to provide warm, person‑centered care in a home setting.</p></div>
+      <div class="card"><h3>Our Values</h3><p>Compassion, dignity, safety, and community.</p></div>
+      <div class="card"><h3>Our Team</h3><p>Experienced caregivers and nurses dedicated to your loved ones.</p></div>
+    </div>
+  </div>
+</section>
+
+
+<section style="background:#FAF7F2" class="section">
+  <div class="container grid-3">
+    <div class="card"><h3>Compassionate Care</h3><p>Personalized assistance with daily living, delivered with dignity and respect.</p></div>
+    <div class="card"><h3>Comfort & Safety</h3><p>Private and shared rooms, secure environment, and 24/7 awake staff.</p></div>
+    <div class="card"><h3>Home‑Cooked Meals</h3><p>Nutritious, delicious meals prepared fresh with dietary needs in mind.</p></div>
+  </div>
+</section>
+
+
+<section style="background:#FAF7F2" class="section alt">
+  <div class="container">
+    <h2>Our Services & Levels of Care</h2>
+    <p class="lead">Right‑sized support that adapts as needs change.</p>
+    <div class="grid-3">
+      <div class="card"><h3>Personal Care</h3><p>Bathing, grooming, dressing, mobility assistance.</p></div>
+      <div class="card"><h3>Medication</h3><p>Reminders, documentation, and coordination.</p></div>
+      <div class="card"><h3>Housekeeping</h3><p>Laundry, cleaning, and linen service.</p></div>
+    </div>
+    <div class="grid-3" style="margin-top:12px">
+      <div class="card"><h3>Independent</h3><p>Minimal support in a social, safe environment.</p></div>
+      <div class="card"><h3>Assisted Living</h3><p>Daily support and supervision as needed.</p></div>
+      <div class="card"><h3>Memory Care (optional)</h3><p>For homes licensed to serve residents with dementia.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:#FAF7F2" class="section">
+  <div class="container">
+    <h2>Photo Gallery</h2>
+    <div class="gallery">
+      <a href="assets/gallery-1.jpg" data-lightbox><img src="assets/gallery-1.jpg" alt="Gallery photo 1"></a><a href="assets/gallery-2.jpg" data-lightbox><img src="assets/gallery-2.jpg" alt="Gallery photo 2"></a><a href="assets/gallery-3.jpg" data-lightbox><img src="assets/gallery-3.jpg" alt="Gallery photo 3"></a><a href="assets/gallery-4.jpg" data-lightbox><img src="assets/gallery-4.jpg" alt="Gallery photo 4"></a><a href="assets/gallery-5.jpg" data-lightbox><img src="assets/gallery-5.jpg" alt="Gallery photo 5"></a><a href="assets/gallery-6.jpg" data-lightbox><img src="assets/gallery-6.jpg" alt="Gallery photo 6"></a>
+    </div>
+  </div>
+</section>
+
+<section style="background:#FAF7F2" class="section">
+  <div class="container">
+    <h2>Activities</h2>
+    <p class="lead">A snapshot of daily and weekly events.</p>
+    <div class="grid-3">
+      <div class="card"><h3>Daily</h3><p>Morning stretch, group breakfast, brain games, afternoon walk, music hour.</p></div>
+      <div class="card"><h3>Weekly</h3><p>Arts & crafts, movie night, gardening club, baking day, visiting pets.</p></div>
+      <div class="card"><h3>Community</h3><p>Seasonal celebrations, birthdays, family BBQs, holiday events.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:#FAF7F2" class="section">
+  <div class="container">
+    <h2>Contact Us</h2>
+    <p class="lead">Map, phone link, and simple form. This can evolve into a dedicated “Book a Tour” workflow.</p>
+    <div class="success" role="status" aria-live="polite">Thanks! Your message has been received. We’ll get back to you shortly.</div>
+    <form id="contact-form" class="form" aria-label="Contact form">
+      <div>
+        <label for="name">Full Name</label>
+        <input id="name" name="name" autocomplete="name" required>
+      </div>
+      <div>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+      </div>
+      <div>
+        <label for="phone">Phone</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel">
+      </div>
+      <div>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+      </div>
+      <button class="cta" type="submit">Send Message</button>
+    </form>
+    <div style="margin-top:24px">
+      <strong>Our Address</strong><br>
+      123 Maple Lane, Your City, ST 00000<br>
+      <a href="tel:+11234567890">(123) 456‑7890</a>
+    </div>
+    <div style="margin-top:12px">
+      <strong>Map</strong>
+      <div class="card" style="height:280px; display:flex;align-items:center;justify-content:center;"><img style="height: 280px;width: 1300px;" src="assets/map"></div>
+    </div>
+  </div>
+</section>
+
+
+
+<footer class="footer">
+  <div class="container cols">
+    <div>
+      <!-- <strong>Your Home Name</strong><br> -->
+      <img style="height:60px;width: 60px;" src="assets/logo.png">
+      <br>
+      Compassionate board & care in a comfortable, safe setting.
+      <div style="margin-top:8px">
+        <span class="badge">Licensed</span>
+        <span class="badge">24/7 Care</span>
+        <span class="badge">Home‑Cooked Meals</span>
+      </div>
+    </div>
+    <div>
+      <strong>Contact</strong><br>
+      123 Maple Lane, Your City, ST<br>
+      <a href="tel:+11234567890">(123) 456‑7890</a><br>
+      <a href="mailto:info@example.com">info@example.com</a>
+    </div>
+    <div>
+      <strong>Quick Links</strong><br>
+      <a href="services.html">Services</a><br>
+      <a href="gallery.html">Photo Gallery</a><br>
+      <a href="activities.html">Activities</a><br>
+      <a href="contact.html">Book a Tour</a>
+    </div>
+  </div>
+  <div class="container" style="padding-top:8px; font-size:12px; color:#64748b;text-align: center;">
+    © <span id="year"></span> Georgian Oasis || Developed By WebDevTaslima || All rights reserved.
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
